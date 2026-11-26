@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atlas Fisioterapia | Santo Antônio do Descoberto – GO</title>
+<meta name="description" content="Atlas Fisioterapia: atendimento humanizado, avaliação individual e cuidado profissional em Santo Antônio do Descoberto – GO.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#102A43;--blue:#2479B9;--sky:#DCEEFF;--white:#fff;--soft:#F4F7FA;--ink:#243B53;--muted:#52667A;--line:#E2EAF2;--sh:0 10px 30px rgba(16,42,67,.08);--r:20px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--soft:#F4F7FA}}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--navy);line-height:1.12;margin:0;font-weight:600;letter-spacing:-.01em}
+p{margin:0}a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:700;font-size:.82rem;letter-spacing:.06em;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s;font-family:inherit}
+.btn-p{background:var(--blue);color:#fff;box-shadow:0 8px 20px rgba(36,121,185,.3)}.btn-p:hover{background:#1c669f;transform:translateY(-2px)}
+.btn-o{border-color:rgba(255,255,255,.55);color:#fff}.btn-o:hover{background:rgba(255,255,255,.12)}
+.btn-s{padding:10px 18px;border-color:var(--sky);color:var(--blue);background:var(--sky)}.btn-s:hover{background:var(--blue);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo b{display:block;font-family:Fraunces,serif;font-size:1.5rem;letter-spacing:.14em;color:var(--navy);line-height:1}
+.logo small{display:block;font-size:.62rem;letter-spacing:.32em;color:var(--blue);font-weight:700;margin-top:4px}
+nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+nav a{font-weight:600;font-size:.93rem;color:var(--ink);padding:6px 0;border-bottom:2px solid transparent}nav a:hover{color:var(--blue);border-color:var(--blue)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;padding:10px}
+.burger span{display:block;height:2px;background:var(--navy);margin:6px 0;transition:.25s}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:140px 0 90px;color:#fff;background:linear-gradient(115deg,#0b1f33 0%,var(--navy) 45%,#1b4f7a 100%);overflow:hidden}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(2.3rem,5vw,4rem)}
+.hero p.sub{margin:26px 0 38px;max-width:540px;font-size:1.12rem;color:#D3E4F5}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.photo{border-radius:28px;overflow:hidden;box-shadow:var(--sh);background:var(--sky);position:relative}
+.photo svg{display:block;width:100%;height:100%}
+.photo figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.92);color:var(--navy);font-size:.72rem;font-weight:600;padding:5px 12px;border-radius:99px}
+.hero .photo{aspect-ratio:4/5;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.bg-motion{position:absolute;inset:0;z-index:1;opacity:.5;pointer-events:none}
+.bg-motion path{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 3.2s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.bg-motion path{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}*{transition:none!important}}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.about .photo{aspect-ratio:5/4}
+h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
+.about p{margin-top:22px;color:var(--muted);font-size:1.08rem;max-width:520px}
+.soft{background:var(--soft)}
+.head{max-width:680px;margin-bottom:52px}.head p{margin-top:16px;color:var(--muted)}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+/* cards */
+.grid{display:grid;gap:22px}
+.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border-radius:var(--r);padding:30px;box-shadow:var(--sh);border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.card h3{font-size:1.28rem}.card p{color:var(--muted);font-size:.96rem;flex:1}
+.ico{width:52px;height:52px;border-radius:16px;background:var(--sky);display:grid;place-items:center}
+.ico svg{width:26px;height:26px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.note{margin-top:30px;font-size:.88rem;color:var(--muted);padding:14px 20px;background:#fff;border-radius:14px;border:1px dashed #b9cde0;display:inline-block}
+/* why */
+.why{background:var(--navy);color:#fff}.why h2{color:#fff}
+.why .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);box-shadow:none}
+.why .card h3{color:#fff}.why .card p{color:#C5D8EA}.why .ico{background:rgba(220,238,255,.14)}.why .ico svg{stroke:var(--sky)}
+/* team */
+.member{padding:0;overflow:hidden}.member .photo{border-radius:0;aspect-ratio:4/4;box-shadow:none}
+.member div.t{padding:24px 26px 28px;display:flex;flex-direction:column;gap:6px}
+.member dl{margin:8px 0 0;font-size:.9rem;color:var(--muted)}.member dt{font-weight:700;color:var(--navy);font-size:.78rem;margin-top:10px}.member dd{margin:0}
+.tbc{background:#FFF6DC;color:#7a5a00;padding:2px 8px;border-radius:6px;font-size:.78rem}
+/* structure */
+.str{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:18px}
+.str .photo:first-child{grid-row:span 2}.str .photo{border-radius:22px}
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.info{display:grid;gap:18px;margin-top:30px}
+.info div{display:flex;gap:16px;align-items:flex-start}.info .ico{flex:none;width:46px;height:46px}
+.info b{display:block;color:var(--navy)}.info span{color:var(--muted);font-size:.96rem}
+.cta-box{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:28px;padding:48px 40px;box-shadow:var(--sh)}
+.cta-box h3{color:#fff;font-size:1.8rem}.cta-box p{margin:16px 0 28px;color:#D3E4F5}
+.cta-box .btn{background:#fff;color:var(--navy)}
+footer{background:#0b1f33;color:#9db6cc;padding:44px 0 36px;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+.logo.f b{color:#fff}.logo.f small{color:#7FB9E6}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.wa svg{width:30px;height:30px;fill:#fff}
+@media (max-width:980px){
+ .g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}
+ .hero .wrap,.about,.contact{grid-template-columns:1fr;gap:40px}.hero .photo{aspect-ratio:16/11;order:-1}.hero{padding-top:110px}
+ .str{grid-template-columns:1fr 1fr;grid-template-rows:auto}.str .photo{aspect-ratio:4/3}.str .photo:first-child{grid-column:span 2;grid-row:auto}
+ .burger{display:block}
+ nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .3s}
+ nav.open{max-height:520px}
+ nav ul{flex-direction:column;gap:0;padding:12px 24px 20px}nav li a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+ .nav .btn{display:none}nav .m-btn{display:block;margin-top:16px}
+}
+@media (min-width:981px){nav .m-btn{display:none}}
+@media (max-width:620px){section{padding:68px 0}.g4,.g3{grid-template-columns:1fr}.btn{width:100%}.cta-box{padding:36px 26px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a href="#inicio" class="logo" aria-label="Atlas Fisioterapia">
+   <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#DCEEFF"/><circle cx="22" cy="12" r="4" fill="#2479B9"/><path d="M10 33c4-2 6-8 12-8s8 6 12 8" stroke="#102A43" stroke-width="3" stroke-linecap="round"/><path d="M22 17v8" stroke="#102A43" stroke-width="3" stroke-linecap="round"/><path d="M13 24c3-4 7-5 9-5s6 1 9 5" stroke="#2479B9" stroke-width="2.5" stroke-linecap="round"/></svg>
+   <span><b>ATLAS</b><small>FISIOTERAPIA</small></span>
+  </a>
+  <nav id="menu" aria-label="Principal">
+   <ul>
+    <li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre nós</a></li><li><a href="#especialidades">Especialidades</a></li><li><a href="#profissionais">Profissionais</a></li><li><a href="#estrutura">Estrutura</a></li><li><a href="#contato">Contato</a></li>
+   </ul>
+   <div class="wrap"><a class="btn btn-p m-btn wa-link" href="#">AGENDAR AVALIAÇÃO</a></div>
+  </nav>
+  <a class="btn btn-p wa-link" href="#" target="_blank" rel="noopener">AGENDAR AVALIAÇÃO</a>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <svg class="bg-motion" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+  <path d="M-20 560C220 420 380 640 620 500S980 300 1240 380" stroke="#7FB9E6" stroke-width="1.5"/>
+  <path d="M-20 610C240 480 400 690 640 550S1000 350 1240 430" stroke="#2479B9" stroke-width="1.5"/>
+  <circle cx="1010" cy="140" r="150" stroke="#2479B9" stroke-width="1" stroke-dasharray="4 8"/>
+ </svg>
+ <div class="wrap">
+  <div>
+   <h1>RECUPERE SEU MOVIMENTO. REDESCUBRA A SUA QUALIDADE DE VIDA.</h1>
+   <p class="sub">Na Atlas Fisioterapia, cada paciente recebe atenção individualizada e cuidado especializado para melhorar sua mobilidade, funcionalidade e qualidade de vida.</p>
+   <div class="cta"><a class="btn btn-p wa-link" href="#" target="_blank" rel="noopener">AGENDAR AVALIAÇÃO</a><a class="btn btn-o" href="#especialidades">CONHEÇA NOSSOS SERVIÇOS</a></div>
+  </div>
+  <figure class="photo" style="margin:0">
+   <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Espaço reservado para fotografia de atendimento fisioterapêutico"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DCEEFF"/><stop offset="1" stop-color="#9CC8EA"/></linearGradient></defs><rect width="400" height="500" fill="url(#g1)"/><circle cx="300" cy="120" r="90" fill="#fff" opacity=".35"/><path d="M0 380c80-40 160 30 240-10s120-40 160-10v140H0z" fill="#2479B9" opacity=".25"/><g stroke="#102A43" stroke-width="5" stroke-linecap="round" fill="none"><circle cx="200" cy="170" r="26" fill="#102A43"/><path d="M200 205v90M200 230l-50 40M200 230l55 30M200 295l-35 75M200 295l40 70"/></g></svg>
+   <figcaption>Inserir foto real de atendimento</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section id="sobre">
+ <div class="wrap about">
+  <figure class="photo" style="margin:0">
+   <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Espaço reservado para fotografia da clínica"><rect width="500" height="400" fill="#DCEEFF"/><rect x="40" y="230" width="420" height="30" rx="14" fill="#2479B9" opacity=".5"/><rect x="90" y="150" width="160" height="80" rx="16" fill="#fff"/><rect x="290" y="110" width="120" height="120" rx="60" fill="#fff" opacity=".7"/><path d="M0 330h500v70H0z" fill="#102A43" opacity=".12"/></svg>
+   <figcaption>Inserir foto real da clínica</figcaption>
+  </figure>
+  <div>
+   <h2>CONHEÇA A ATLAS FISIOTERAPIA</h2>
+   <p>A Atlas Fisioterapia é um espaço dedicado ao cuidado, à reabilitação e à promoção da saúde. Nosso propósito é oferecer atendimento humanizado, buscando compreender as necessidades de cada paciente e contribuir para uma melhor qualidade de vida.</p>
+  </div>
+ </div>
+</section>
+
+<section class="soft" id="especialidades">
+ <div class="wrap">
+  <div class="head"><h2>ESPECIALIDADES E SERVIÇOS</h2><p>Conheça as modalidades de atendimento da clínica. Fale conosco para saber qual é a mais adequada ao seu caso.</p></div>
+  <div class="grid g4" id="servicos"></div>
+  <p class="note">Categorias sugeridas, pendentes de confirmação pela clínica antes da publicação.</p>
+ </div>
+</section>
+
+<section class="why" id="diferenciais">
+ <div class="wrap">
+  <div class="head"><h2>POR QUE ESCOLHER A ATLAS FISIOTERAPIA?</h2></div>
+  <div class="grid g4">
+   <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.800-8 11-8 11z"/></svg></div><h3>Atendimento humanizado</h3><p>Cada paciente merece atenção, respeito e cuidado individualizado.</p></div>
+   <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M9 4h6M10 2h4v4h-4zM7 5H5v16h14V5h-2M9 13l2 2 4-4"/></svg></div><h3>Avaliação individual</h3><p>Compreender as necessidades e os objetivos de cada paciente.</p></div>
+   <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.500-3.400 8-8 9-4.600-1-8-4.500-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Cuidado profissional</h3><p>Atendimento realizado por profissionais devidamente habilitados.</p></div>
+   <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div><h3>Foco na qualidade de vida</h3><p>Promover saúde, funcionalidade e bem-estar.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="profissionais">
+ <div class="wrap">
+  <div class="head"><h2>NOSSA EQUIPE</h2><p>Conheça os fisioterapeutas da Atlas.</p></div>
+  <div class="grid g3" id="equipe"></div>
+  <p class="note">Dados dos profissionais em preenchimento. O número de registro (CREFITO) só deve ser exibido com autorização de cada profissional.</p>
+ </div>
+</section>
+
+<section class="soft" id="estrutura">
+ <div class="wrap">
+  <div class="head"><h2>NOSSA ESTRUTURA</h2><p>Um ambiente pensado para o conforto e a segurança de cada atendimento.</p></div>
+  <div class="str" id="fotos"></div>
+ </div>
+</section>
+
+<section id="contato">
+ <div class="wrap contact">
+  <div>
+   <h2>FALE COM A ATLAS</h2>
+   <div class="info">
+    <div><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.200 7-12a7 7 0 0 0-14 0c0 5.800 7 12 7 12z"/><circle cx="12" cy="10" r="2.500"/></svg></span><p><b>Endereço</b><span>[Endereço da clínica]<br>Santo Antônio do Descoberto – GO</span></p></div>
+    <div><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><p><b>Horário de atendimento</b><span>[Dias e horários a confirmar]</span></p></div>
+    <div><span class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><p><b>WhatsApp</b><span id="phoneTxt"></span></p></div>
+   </div>
+  </div>
+  <div class="cta-box">
+   <h3>Agende sua avaliação</h3>
+   <p>Conte-nos o que você sente e nossa equipe retorna pelo WhatsApp para combinar o melhor horário.</p>
+   <a class="btn wa-link" href="#" target="_blank" rel="noopener">AGENDAR PELO WHATSAPP</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="logo f"><span><b>ATLAS</b><small>FISIOTERAPIA</small></span></div>
+  <p>© 2026 Atlas Fisioterapia · Santo Antônio do Descoberto – GO</p>
+ </div>
+</footer>
+
+<a class="wa wa-link" href="#" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm5.200 14.100c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.200c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.3.500-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.400.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg></a>
+
+<script>
+// ===== CONFIGURAÇÃO: substituir pelos dados reais da clínica =====
+const WHATSAPP = "5562900000000"; // formato: 55 + DDD + número
+const MSG = "Olá! Gostaria de agendar uma avaliação na Atlas Fisioterapia.";
+const url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(MSG);
+document.querySelectorAll(".wa-link").forEach(a => { a.href = url; a.target = "_blank"; a.rel = "noopener"; });
+document.getElementById("phoneTxt").textContent = "[Número a confirmar]";
+
+const I = {
+ bone:'<path d="M7 7a2.500 2.500 0 1 0-3 3l10 10a2.500 2.500 0 1 0 3-3L7 7z"/>',
+ bandage:'<rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-35 12 12)"/><path d="M10 10.500h.01M13 13.500h.01"/>',
+ run:'<circle cx="14" cy="4.500" r="2"/><path d="M8 21l3-6 3 2v4M11 15l-1-5 4-2 3 3h3M8 11l2-3"/>',
+ move:'<path d="M5 9l-3 3 3 3M19 9l3 3-3 3M9 5l3-3 3 3M9 19l3 3 3-3M2 12h20M12 2v20"/>',
+ muscle:'<path d="M4 15c0-4 3-8 7-8 3 0 3 3 6 3 2 0 3-1 3-1v6c-3 3-7 4-10 4-3 0-6-1-6-4z"/>',
+ post:'<path d="M12 3v18M3 12h18"/><rect x="4" y="4" width="16" height="16" rx="4"/>',
+ shield:'<path d="M12 3l8 3v6c0 4.500-3.400 8-8 9-4.600-1-8-4.500-8-9V6z"/>',
+ spine:'<path d="M12 3c-2 2 2 3 0 5s2 3 0 5 2 3 0 5 1 2 0 3"/><path d="M9 6h6M9.500 11h5M9.500 16h5"/>'
+};
+const S = [
+ ["Fisioterapia ortopédica","Cuidado de ossos, músculos e articulações para recuperar a função do corpo.","bone"],
+ ["Fisioterapia traumatológica","Acompanhamento após lesões e traumas, respeitando cada fase da recuperação.","bandage"],
+ ["Fisioterapia esportiva","Atenção a atletas e praticantes de atividade física, da lesão ao retorno.","run"],
+ ["Reabilitação funcional","Foco em recuperar autonomia e facilitar as atividades do dia a dia.","move"],
+ ["Tratamento de dores musculares","Avaliação das causas da dor para orientar o cuidado mais adequado.","muscle"],
+ ["Reabilitação pós-operatória","Apoio na recuperação após cirurgias, conforme orientação médica.","post"],
+ ["Fisioterapia preventiva","Orientação e cuidado para reduzir riscos e manter o corpo saudável.","shield"],
+ ["Fisioterapia para coluna","Atenção às queixas da coluna, com avaliação postural e funcional.","spine"]
+];
+document.getElementById("servicos").innerHTML = S.map(s =>
+ `<article class="card"><div class="ico"><svg viewBox="0 0 24 24">${I[s[2]]}</svg></div><h3>${s[0]}</h3><p>${s[1]}</p><a class="btn btn-s wa-link" href="${url}" target="_blank" rel="noopener">SAIBA MAIS</a></article>`).join("");
+
+const person = `<svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Espaço reservado para foto do profissional"><rect width="400" height="400" fill="#DCEEFF"/><circle cx="200" cy="155" r="62" fill="#9CC8EA"/><path d="M60 400c0-90 60-140 140-140s140 50 140 140z" fill="#2479B9" opacity=".55"/></svg>`;
+document.getElementById("equipe").innerHTML = [1,2,3].map(() =>
+ `<article class="card member"><figure class="photo" style="margin:0">${person}<figcaption>Inserir foto</figcaption></figure><div class="t"><h3>[Nome completo]</h3><dl><dt>Especialidade</dt><dd><span class="tbc">a confirmar</span></dd><dt>Formação acadêmica</dt><dd><span class="tbc">a confirmar</span></dd><dt>Registro profissional</dt><dd><span class="tbc">exibir apenas com autorização</span></dd></dl></div></article>`).join("");
+
+const labels = ["Sala de atendimento","Recepção","Área de exercícios","Ambiente de avaliação"].slice(0,4);
+document.getElementById("fotos").innerHTML = labels.slice(0,3).map((l,i) =>
+ `<figure class="photo" style="margin:0"><svg viewBox="0 0 500 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Espaço reservado: ${l}"><rect width="500" height="360" fill="${i%2?'#C7E1F7':'#DCEEFF'}"/><rect x="60" y="190" width="380" height="26" rx="12" fill="#2479B9" opacity=".4"/><circle cx="360" cy="100" r="50" fill="#fff" opacity=".6"/></svg><figcaption>${l} · inserir foto</figcaption></figure>`).join("");
+
+// menu mobile
+const b = document.getElementById("burger"), m = document.getElementById("menu");
+b.addEventListener("click", () => { const o = m.classList.toggle("open"); b.setAttribute("aria-expanded", o); });
+m.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { m.classList.remove("open"); b.setAttribute("aria-expanded", false); }));
+</script>
+</body>
+</html>
